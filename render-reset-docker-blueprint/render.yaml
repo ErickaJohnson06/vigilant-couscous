@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: render-reset-docker
+    env: docker
+    plan: starter
+    autoDeploy: true
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PIP_ONLY_BINARY
+        value: ":all:"
+      - key: PORT
+        value: "8080"
